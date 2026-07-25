@@ -1,0 +1,51 @@
+@import url("https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Sora:wght@500;600;700;800&display=swap");
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  @apply font-body text-acm-charcoal bg-white antialiased;
+}
+
+h1, h2, h3, h4, h5, h6 {
+  @apply font-display;
+}
+
+::selection {
+  @apply bg-acm-purple-200 text-acm-purple-900;
+}
+
+::-webkit-scrollbar {
+  width: 10px;
+}
+::-webkit-scrollbar-track {
+  background: #f7f3fb;
+}
+::-webkit-scrollbar-thumb {
+  background: #c3a3de;
+  border-radius: 999px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #a674cb;
+}
+
+.container-page {
+  @apply max-w-7xl mx-auto px-5 sm:px-8 lg:px-10;
+}
+
+.section-heading-eyebrow {
+  @apply inline-block text-xs font-semibold tracking-[0.18em] uppercase text-acm-purple-600 bg-acm-purple-50 px-3 py-1.5 rounded-full border border-acm-purple-100;
+}
+
+.btn-primary {
+  @apply inline-flex items-center justify-center gap-2 rounded-xl bg-acm-purple-700 px-6 py-3 text-sm font-semibold text-white shadow-soft transition-all duration-200 hover:bg-acm-purple-800 hover:shadow-card-hover hover:-translate-y-0.5 active:translate-y-0;
+}
+
+.btn-secondary {
+  @apply inline-flex items-center justify-center gap-2 rounded-xl bg-white px-6 py-3 text-sm font-semibold text-acm-purple-700 border border-acm-purple-200 shadow-soft transition-all duration-200 hover:border-acm-purple-400 hover:bg-acm-purple-50 hover:-translate-y-0.5 active:translate-y-0;
+}
